@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Tony Incarnato
 
-<!--
-**Natonaga/Natonaga** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Technology and business operations leader.** 20+ years across public and private organizations, turning complex systems and data into clear, practical decisions.
 
-Here are some ideas to get you started:
+## What I work on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Enterprise systems and business automation
+- Geospatial intelligence (GIS) and operational dashboards
+- Data engineering and cloud pipelines
+- AI and advanced analytics
+- Application development
+
+## Projects
+
+- **[GoAskTony.com](https://goasktony.com)**: my professional portfolio, including the Gray Skies (emergency operations) and Blue Skies (everyday operations) case studies.
+- **[Go Ask Sunny](https://goasksunny.com)**: a free Florida beach-planning guide with a beach day planner for the Gulf Coast.
+
+Most of my code lives in private repositories, so this profile is a short introduction rather than a code showcase.
+
+## Get in touch
+
+Based in Bradenton, Florida. The best way to reach me is through [goasktony.com](https://goasktony.com).
